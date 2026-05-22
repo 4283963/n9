@@ -1,0 +1,16 @@
+{
+  "name": "warehouse-drone-3d-monitor",
+  "version": "1.0.0",
+  "description": "大型室内智能仓库无人机巡检航道3D监控可视化系统",
+  "main": "ws_server.js",
+  "scripts": {
+    "start": "node ws_server.js",
+    "server": "node ws_server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "keywords": ["warehouse", "drone", "3d", "websocket", "three.js"],
+  "author": "",
+  "license": "MIT"
+}
